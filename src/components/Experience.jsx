@@ -86,7 +86,7 @@ const Experience = () => {
             role: 'Senior Software Engineer',
             company: 'Capgemini Technology Services',
             location: 'Hyderabad, India',
-            date: 'Jan 2020 – Jun 2022',
+            date: 'Oct 2020 – Jun 2022',
             details: [
                 'Engineered business-critical backend microservices using Java J2EE and Spring Boot to streamline claims processing workflows.',
                 'Led end-to-end cloud data platform migration to Azure, architecting scalable microservices and orchestrating deployments using Kubernetes and Docker.',
@@ -97,10 +97,10 @@ const Experience = () => {
             ]
         },
         {
-            role: 'Trainee Analyst',
+            role: 'Developer Trainee',
             company: 'Capgemini Technology Services',
             location: 'Hyderabad, India',
-            date: 'Jan 2019 – Dec 2019',
+            date: 'Jan 2019 – Oct 2020',
             details: [
                 'Completed intensive software development bootcamp with hands-on training in Agile, Waterfall, and Scrum methodologies.',
                 'Implemented scalable code-based solutions to enhance system functionality, performance optimization, and user experience.'
