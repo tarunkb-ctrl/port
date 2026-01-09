@@ -1,0 +1,166 @@
+.hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-top: 120px;
+    padding-bottom: 130px;
+    /* Added to prevent overlap with navbar */
+    background: radial-gradient(circle at center, #2a1b3d 0%, var(--bg-dark) 70%);
+    text-align: center;
+    position: relative;
+}
+
+.hero-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+}
+
+.hero-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+}
+
+.profile-img-wrapper {
+    margin-bottom: 2rem;
+    position: relative;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.profile-img-border {
+    width: 220px;
+    height: 220px;
+    border-radius: 50%;
+    padding: 5px;
+    background: var(--gradient-main);
+    box-shadow: 0 0 30px rgba(168, 85, 247, 0.3);
+    animation: pulse-glow 3s infinite ease-in-out;
+}
+
+@keyframes pulse-glow {
+    0% {
+        box-shadow: 0 0 30px rgba(168, 85, 247, 0.3);
+        transform: scale(1);
+    }
+
+    50% {
+        box-shadow: 0 0 60px rgba(168, 85, 247, 0.6);
+        transform: scale(1.05);
+    }
+
+    100% {
+        box-shadow: 0 0 30px rgba(168, 85, 247, 0.3);
+        transform: scale(1);
+    }
+}
+
+.profile-img {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid var(--bg-dark);
+}
+
+.hero-greeting {
+    font-size: 4rem;
+    font-weight: 800;
+    margin-bottom: 0.5rem;
+    line-height: 1.1;
+}
+
+.hero-name {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+}
+
+.hero-role {
+    font-size: 1.25rem;
+    color: var(--text-secondary);
+    margin-bottom: 2.5rem;
+}
+
+.hero-actions {
+    display: flex;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.btn-outline {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.8rem 1.5rem;
+    border-radius: 2rem;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    background: rgba(255, 255, 255, 0.05);
+    color: var(--text-primary);
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.btn-outline:hover {
+    background: rgba(255, 255, 255, 0.1);
+    border-color: var(--primary);
+    transform: translateY(-2px);
+}
+
+@media (max-width: 768px) {
+    .hero {
+        padding-top: 100px;
+    }
+
+    .hero-greeting {
+        font-size: 2.5rem;
+    }
+
+    .hero-name {
+        font-size: 1.8rem;
+    }
+
+    .hero-role {
+        font-size: 1rem;
+    }
+
+    .profile-img-border {
+        width: 180px;
+        height: 180px;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero {
+        padding-top: 80px;
+        padding-bottom: 100px;
+    }
+
+    .hero-greeting {
+        font-size: 2rem;
+    }
+
+    .hero-name {
+        font-size: 1.5rem;
+    }
+
+    .hero-role {
+        font-size: 0.9rem;
+        margin-bottom: 2rem;
+    }
+
+    .profile-img-border {
+        width: 150px;
+        height: 150px;
+    }
+
+    .btn-outline {
+        padding: 0.6rem 1.2rem;
+        font-size: 0.9rem;
+    }
+}

@@ -1,0 +1,51 @@
+.about {
+    padding: 5rem 0;
+    position: relative;
+}
+
+.about-card {
+    padding: 3rem;
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: #e2e8f0;
+    max-width: 900px;
+    margin: 0 auto;
+    text-align: justify;
+}
+
+.icon-gradient {
+    color: var(--accent);
+}
+
+.highlight {
+    color: var(--accent);
+    font-weight: 600;
+}
+
+.highlight-purple {
+    color: #a855f7;
+    font-weight: 600;
+}
+
+.highlight-pink {
+    color: #ec4899;
+    font-weight: 600;
+}
+
+@media (max-width: 768px) {
+    .about-card {
+        padding: 2rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .about {
+        padding: 3rem 0;
+    }
+
+    .about-card {
+        padding: 1.5rem;
+        font-size: 1rem;
+        line-height: 1.6;
+    }
+}

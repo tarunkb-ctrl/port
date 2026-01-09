@@ -1,0 +1,248 @@
+.experience {
+    padding: 5rem 0;
+}
+
+.section-subtitle {
+    text-align: center;
+    color: var(--text-secondary);
+    margin-bottom: 4rem;
+    margin-top: -2rem;
+    font-size: 1.2rem;
+}
+
+.timeline {
+    position: relative;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.timeline-line {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 2px;
+    height: 100%;
+    background: var(--accent);
+    opacity: 0.3;
+}
+
+.experience-item {
+    display: flex;
+    justify-content: center;
+    padding-bottom: 3rem;
+    width: 100%;
+    position: relative;
+}
+
+.timeline-dot {
+    position: absolute;
+    left: 50%;
+    top: 0;
+    transform: translateX(-50%);
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background: var(--bg-dark);
+    border: 4px solid var(--accent);
+    z-index: 2;
+    box-shadow: 0 0 10px var(--accent);
+}
+
+.experience-card {
+    width: 45%;
+    padding: 2rem;
+    cursor: pointer;
+    transition: transform 0.3s ease, background 0.3s ease;
+    position: relative;
+}
+
+.experience-card:hover {
+    background: var(--bg-card-hover);
+}
+
+/* Alternating layout */
+.experience-item-wrapper.left .experience-item {
+    justify-content: flex-start;
+}
+
+.experience-item-wrapper.right .experience-item {
+    justify-content: flex-end;
+}
+
+.experience-item-wrapper.left .experience-card {
+    margin-right: 55%;
+    text-align: left;
+}
+
+.experience-item-wrapper.right .experience-card {
+    margin-left: 55%;
+    text-align: left;
+}
+
+/* Reset margins for flexbox alignment if needed, but using margins ensures clearing the center line */
+.experience-item-wrapper.left .experience-item {
+    justify-content: flex-end;
+    /* Align to center line from left */
+}
+
+.experience-item-wrapper.right .experience-item {
+    justify-content: flex-start;
+    /* Align to center line from right */
+}
+
+/* Correct logic: 
+   Left items: Card should be on the left side (0-45%), ending at 45%.
+   Right items: Card should be on the right side (55-100%), starting at 55%.
+*/
+
+.experience-item-wrapper.left .experience-item {
+    justify-content: flex-start;
+}
+
+.experience-item-wrapper.right .experience-item {
+    justify-content: flex-end;
+}
+
+/* Removed row-reverse and right-align overrides for left wrapper */
+
+/* Connecting lines */
+.experience-item:nth-child(odd) .experience-card::after {
+    content: '';
+    position: absolute;
+    top: 10px;
+    right: -5%;
+    /* Adjust based on gap */
+    width: 5%;
+    /* Connect to center line */
+    height: 2px;
+    background: var(--accent);
+    opacity: 0.3;
+    display: none;
+    /* Simplified for now */
+}
+
+.experience-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 1rem;
+}
+
+.role-title {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--text-primary);
+}
+
+.company-name {
+    font-size: 1.1rem;
+    color: var(--accent);
+    margin-top: 0.2rem;
+}
+
+.toggle-icon {
+    font-size: 1.5rem;
+    color: var(--text-secondary);
+}
+
+.experience-meta {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    margin-bottom: 1.5rem;
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+}
+
+.meta-item {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.experience-details ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+.experience-details li {
+    position: relative;
+    padding-left: 1.5rem;
+    margin-bottom: 0.8rem;
+    color: #d1d5db;
+    text-align: left;
+}
+
+.experience-details li::before {
+    content: '▸';
+    position: absolute;
+    left: 0;
+    color: var(--secondary);
+}
+
+.click-hint {
+    font-size: 0.8rem;
+    color: var(--text-secondary);
+    text-align: right;
+    margin-top: 1rem;
+    font-style: italic;
+}
+
+@media (max-width: 768px) {
+    .timeline-line {
+        left: 20px;
+    }
+
+    .timeline-dot {
+        left: 20px;
+    }
+
+    .experience-item-wrapper.left .experience-card,
+    .experience-item-wrapper.right .experience-card {
+        margin: 0;
+        text-align: left;
+    }
+
+    .experience-item {
+        justify-content: flex-start !important;
+        padding-left: 50px;
+        padding-right: 0;
+    }
+
+    .experience-card {
+        width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    .experience {
+        padding: 3rem 0;
+    }
+
+    .timeline-line {
+        left: 15px;
+    }
+
+    .timeline-dot {
+        left: 15px;
+        width: 16px;
+        height: 16px;
+    }
+
+    .experience-item {
+        padding-left: 40px;
+        padding-bottom: 2rem;
+    }
+
+    .experience-card {
+        padding: 1.5rem;
+    }
+
+    .role-title {
+        font-size: 1.2rem;
+    }
+
+    .company-name {
+        font-size: 1rem;
+    }
+}

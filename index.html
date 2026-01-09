@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tarun Kumar Bandaru</title>
+  <link href="https://cdn.jsdelivr.net/npm/@n8n/chat/dist/style.css" rel="stylesheet" />
+</head>
+
+<body>
+  <div id="root"></div>
+  <script type="module" src="/src/main.jsx"></script>
+  <script type="module">
+    import { createChat } from 'https://cdn.jsdelivr.net/npm/@n8n/chat/dist/chat.bundle.es.js';
+    createChat({
+      webhookUrl: 'https://n8n.ctrl-apps.online/webhook/d23ae198-8784-4eb0-a9f1-8fe116936fec/chat',
+      initialMessages: [
+        'Hi there! 👋',
+        'How can I assist you to know more about Tarun today?'
+      ],
+      i18n: {
+        en: {
+          title: "Tarun's Chat Bot",
+          subtitle: "Start a chat. Powered by Google Gemini.",
+        }
+      },
+      enableStreaming: false,
+    });
+  </script>
+</body>
+
+</html>

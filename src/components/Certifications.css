@@ -1,0 +1,118 @@
+.certifications {
+    padding: 5rem 0;
+}
+
+.cert-header {
+    text-align: center;
+    margin-bottom: 4rem;
+}
+
+.certifications-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 2rem;
+}
+
+.cert-card {
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 220px;
+    transition: transform 0.3s ease, border-color 0.3s ease;
+    background: rgba(255, 255, 255, 0.03);
+}
+
+.cert-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--primary);
+    background: var(--bg-card-hover);
+}
+
+.cert-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 1.5rem;
+}
+
+.cert-icon-main {
+    font-size: 2rem;
+    color: var(--secondary);
+}
+
+.cert-icon-link {
+    font-size: 1rem;
+    color: var(--text-secondary);
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+.cert-icon-link:hover {
+    color: var(--accent);
+}
+
+.cert-title {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin-bottom: 0.5rem;
+    line-height: 1.4;
+}
+
+.cert-issuer {
+    font-size: 1rem;
+    color: var(--text-secondary);
+    margin-bottom: 1.5rem;
+}
+
+.cert-footer {
+    margin-top: auto;
+}
+
+.verified-badge {
+    display: inline-block;
+    padding: 0.3rem 0.8rem;
+    background: rgba(34, 197, 94, 0.1);
+    color: #4ade80;
+    border-radius: 2rem;
+    font-size: 0.8rem;
+    font-weight: 600;
+    border: 1px solid rgba(34, 197, 94, 0.2);
+}
+
+.in-progress-badge {
+    display: inline-block;
+    padding: 0.3rem 0.8rem;
+    background: rgba(234, 179, 8, 0.1);
+    color: #facc15;
+    border-radius: 2rem;
+    font-size: 0.8rem;
+    font-weight: 600;
+    border: 1px solid rgba(234, 179, 8, 0.2);
+}
+
+@media (max-width: 768px) {
+    .certifications-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 480px) {
+    .certifications {
+        padding: 3rem 0;
+    }
+
+    .cert-card {
+        padding: 1.5rem;
+        min-height: auto;
+    }
+
+    .cert-title {
+        font-size: 1.1rem;
+    }
+
+    .cert-issuer {
+        font-size: 0.9rem;
+    }
+}
