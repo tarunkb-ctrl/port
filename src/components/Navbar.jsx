@@ -41,7 +41,7 @@ const Navbar = () => {
                     ))}
                 </ul>
 
-                <a href="https://docs.google.com/document/d/1jwxuoplMgxm14u0v8BOA5wnBg62q6EP_/edit?usp=sharing&ouid=104070077525523407646&rtpof=true&sd=true" className="btn-primary" target="_blank" rel="noopener noreferrer">
+                <a href="https://drive.google.com/file/d/19_rKfq7GhtPTgziEzQouRo9hrRkS1e9s/view?usp=sharing" className="btn-primary" target="_blank" rel="noopener noreferrer">
                     <FiDownload /> Resume
                 </a>
             </div>
